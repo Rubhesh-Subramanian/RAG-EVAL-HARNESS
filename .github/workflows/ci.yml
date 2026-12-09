@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests scripts
+      - run: pytest -q
+      # Quality gate: fails the build if RAG metrics regress below configs/baseline.toml
+      - run: rag-eval run configs/baseline.toml
+      - run: rag-eval compare configs/*.toml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: results/

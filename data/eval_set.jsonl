@@ -1,0 +1,18 @@
+{"id": "hol-01", "question": "How many weeks of paid holiday are most workers entitled to each year?", "facts": [["5.6 weeks"]], "sources": ["/holiday-entitlement-rights"], "verified": "2026-12-09"}
+{"id": "hol-02", "question": "How many days of paid annual leave does someone working a 5-day week get?", "facts": [["28 days"]], "sources": ["/holiday-entitlement-rights"], "verified": "2026-12-09"}
+{"id": "hol-03", "question": "I work 3 days a week. What is my minimum holiday entitlement?", "facts": [["16.8"]], "sources": ["/holiday-entitlement-rights"], "verified": "2026-12-09"}
+{"id": "hol-04", "question": "Does working 6 days a week mean I get more than 28 days of statutory paid holiday?", "facts": [["28 days"]], "sources": ["/holiday-entitlement-rights"], "verified": "2026-12-09"}
+{"id": "hol-05", "question": "Must my employer give me bank holidays as paid leave?", "facts": [["do not have to", "don't have to", "not required"]], "sources": ["/holiday-entitlement-rights"], "verified": "2026-12-09"}
+{"id": "ssp-01", "question": "What is the weekly amount of Statutory Sick Pay?", "facts": [["123.25"]], "sources": ["/statutory-sick-pay"], "verified": "2026-12-09"}
+{"id": "ssp-02", "question": "For how many weeks can an employer pay Statutory Sick Pay?", "facts": [["28 weeks"]], "sources": ["/statutory-sick-pay"], "verified": "2026-12-09"}
+{"id": "mat-01", "question": "How long is Statutory Maternity Leave in total?", "facts": [["52 weeks"]], "sources": ["/maternity-pay-leave/leave"], "verified": "2026-12-09"}
+{"id": "mat-02", "question": "How much maternity leave must be taken after the baby is born?", "facts": [["2 weeks"]], "sources": ["/maternity-pay-leave/leave"], "verified": "2026-12-09"}
+{"id": "mat-03", "question": "How many weeks of compulsory maternity leave apply to factory workers?", "facts": [["4 weeks"]], "sources": ["/maternity-pay-leave/leave"], "verified": "2026-12-09"}
+{"id": "mat-04", "question": "What is the earliest maternity leave can usually start?", "facts": [["11 weeks"]], "sources": ["/maternity-pay-leave/leave"], "verified": "2026-12-09"}
+{"id": "mat-05", "question": "How much notice is needed to change my return to work date after maternity leave?", "facts": [["8 weeks"]], "sources": ["/maternity-pay-leave/leave"], "verified": "2026-12-09"}
+{"id": "smp-01", "question": "For how many weeks is Statutory Maternity Pay paid?", "facts": [["39 weeks"]], "sources": ["/maternity-pay-leave/pay"], "verified": "2026-12-09"}
+{"id": "smp-02", "question": "How much is Statutory Maternity Pay for the first 6 weeks?", "facts": [["90%"]], "sources": ["/maternity-pay-leave/pay"], "verified": "2026-12-09"}
+{"id": "smp-03", "question": "What is the weekly rate of Statutory Maternity Pay after the first 6 weeks?", "facts": [["194.32"]], "sources": ["/maternity-pay-leave/pay"], "verified": "2026-12-09"}
+{"id": "neg-01", "question": "What is the main rate of UK corporation tax?", "facts": [], "sources": [], "answerable": false}
+{"id": "neg-02", "question": "How much is Statutory Paternity Pay per week?", "facts": [], "sources": [], "answerable": false}
+{"id": "neg-03", "question": "What is the National Living Wage hourly rate?", "facts": [], "sources": [], "answerable": false}

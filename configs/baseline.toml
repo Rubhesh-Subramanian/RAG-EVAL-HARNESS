@@ -1,0 +1,14 @@
+name = "baseline"
+
+[pipeline]
+corpus_dir = "data/sample_corpus"
+chunk_size = 60
+chunk_overlap = 15
+top_k = 3
+
+# Regression gate: CI fails if quality drops below the current baseline.
+# Raise these as the pipeline improves.
+[gate]
+hit_rate = 0.95
+fact_recall = 0.65
+false_refusal_rate = 0.1

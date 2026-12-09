@@ -1,0 +1,7 @@
+name = "large_chunks_k1"
+
+[pipeline]
+corpus_dir = "data/sample_corpus"
+chunk_size = 200
+chunk_overlap = 20
+top_k = 1

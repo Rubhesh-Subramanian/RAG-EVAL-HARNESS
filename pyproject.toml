@@ -1,0 +1,29 @@
+[project]
+name = "rag-eval-harness"
+version = "1.0.0"
+description = "Measure and gate the quality of a RAG pipeline over GOV.UK guidance"
+requires-python = ">=3.11"
+dependencies = []  # core harness is pure standard library
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40"]
+openai = ["openai>=1.40"]
+fetch = ["requests>=2.31"]
+dev = ["pytest>=8", "ruff==0.16.9"]
+
+[project.scripts]
+rag-eval = "rag_eval.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
